@@ -1,6 +1,8 @@
 # Add a constructor to the class Vehicle
 class Vehicle:
-    pass
+        def __init__(self, make, model):
+            self.make = make
+            self.model = model
 
 
 if __name__ == "__main__":

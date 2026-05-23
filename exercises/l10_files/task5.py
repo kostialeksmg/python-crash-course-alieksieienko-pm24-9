@@ -9,7 +9,8 @@ L10_PATH = Path(__file__).parent
 #
 # HINT. Don't forget to close file
 def read(path: Path) -> str:
-    pass
+    with open(path) as f:
+        return f.read()
 
 
 # Do not modify the code below

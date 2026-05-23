@@ -7,7 +7,10 @@
 #
 # NOTE: use // division to define slice start index
 def middle(s: str, n: int) -> str:
-    pass
+    if n >= len(s):
+        return s
+    start_index = (len(s) - n) // 2
+    return s[start_index:start_index + n]
 
 
 # Do not change the below's code

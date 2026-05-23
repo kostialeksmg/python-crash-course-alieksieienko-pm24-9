@@ -1,6 +1,11 @@
 # Add required methods to the class Vehicle
 class Vehicle:
-    pass
+        def __init__(self, make, model):
+            self.make = make
+            self.model = model
+
+        def is_truck(self):
+            return self.make == "Mercedes" and self.model == "Actros"
 
 
 if __name__ == "__main__":

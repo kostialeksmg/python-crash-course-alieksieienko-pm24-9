@@ -3,7 +3,12 @@
 # HINT:
 # Use while loop to count sum from 0 to n (included)
 def sum_to(n: int) -> int:
-    pass
+    total_sum = 0
+    current = 0
+    while current <= n:
+        total_sum += current
+        current += 1
+    return total_sum
 
 
 # Do not change the below's code

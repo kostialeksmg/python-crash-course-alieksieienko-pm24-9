@@ -1,7 +1,15 @@
 # Use `while` loop to calculate the number
 # of digits in a number `n`
 def count_digits(n: int) -> int:
-    pass
+    if n == 0:
+        return 1
+        
+    count = 0
+    while n > 0:
+        count += 1
+        n //= 10  # Ділимо націло на 10, прибираючи останню цифру
+        
+    return count
 
 
 # Do not change the below's code

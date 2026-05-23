@@ -5,7 +5,9 @@
 # If argument `reverse` is set to `True`, the function
 # must return a list which contains integers in a range [n; 1]
 def fill(n: int, reverse: bool = False) -> list[int]:
-    pass
+    if reverse:
+        return list(range(n, 0, -1))
+    return list(range(1, n + 1))
 
 
 # Do not change the below's code

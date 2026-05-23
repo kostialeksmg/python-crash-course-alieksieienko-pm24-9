@@ -3,7 +3,15 @@
 #
 # Return `None`, if list is empty
 def find_max(l: list[int]) -> int | None:
-    pass
+    if not l:  # Перевірка на порожній список
+        return None
+
+    max_val = l[0]  # Припускаємо, що перший елемент — найбільший
+    for num in l:
+        if num > max_val:
+            max_val = num
+
+    return max_val
 
 
 # Do not change the below's code
